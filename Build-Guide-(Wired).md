@@ -1,8 +1,6 @@
-# Build Guide - Wired
-
 The wired build makes use of an Pro Micro microcontroller board and the [QMK](https://docs.qmk.fm/#/) Firmware
 
-## Bill Of Materials
+# Bill Of Materials
 
 | Part Name                    | Amount | Notes / Link                                                 |
 | ---------------------------- | ------ | ------------------------------------------------------------ |
@@ -28,7 +26,7 @@ The wired build makes use of an Pro Micro microcontroller board and the [QMK](ht
 | 2.2uF Capacitor (TrackPoint) | 1      | Only required if you are going to use a TrackPoint, SMD 0603 Footprint |
 | TrackPoint                   | 1      | *(Optional)* Only supported on the master side (by default right halve)<br />The PCB is designed for a TrackPoint of a Thinkpad X230S, X240, X240S, X250, X250S, X260 or X270 |
 
-## Instructions
+# Instructions
 
 1. Solder the diodes to the bottom of the PCB
 2. If you are going to use a TrackPoint you have also to solder the resistors R3, R4 and R5 and the capacitor C1 to the bottom of the PCB (only on the halve where you will connect the TrackPoint)
