@@ -47,8 +47,9 @@ The wireless build uses a Pro Micro-compatible Bluetooth board like the [nice!na
 11. Solder the battery to the main PCB and fix it in place with some tape
 12. Close the case by screwing the bottom plate into place and add your keycaps
 
-**Note:** Check the pictures in the asset folder for some visual aid.
-
+**Some Pictures for visual aid**
+|![Case - LCD](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wireless_case_lcd.jpg)|![PCB - Back](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wireless_pcb_side.jpg)|![Case - Side](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wireless_case_pwr_switch.jpg)|![Case - Final](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wireless_top.jpg)|
+|----|----|----|----|
 # ZMK Config
 
 You can find my ZMK configuration in the following repository: [buzzard-config/boards/arm/tps42 at main · crehmann/buzzard-config (github.com)](https://github.com/crehmann/buzzard-config/tree/main/boards/arm/tps42)
