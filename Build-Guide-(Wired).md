@@ -46,3 +46,7 @@ The wired build makes use of an Pro Micro microcontroller board and the [QMK](ht
 16. Close the case by screwing the bottom plate into place and add your keycaps
 
 **Some Pictures for visual aid:**
+|![Wired PCB - Front](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wired_pcb_front.jpg)|![Wired PCB - Back](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wired_pcb_back.jpg)|![Wired PCB - Side](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wired_pcb_side.jpg)|![Wired PCB - OLED Shield](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wired_pcb_shield_closeup.jpg)|
+|----|----|----|----|
+|![TrackPoint - Back](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/trackpoint_back.jpg)|![TrackPoint - Front](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/trackpoint_front.jpg)|![TrackPoint - Labret](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/trackpoint_labret.jpg)|![TrackPoint - Wiring](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/trackpoint_wiring.jpg)|
+|![Case - Acriylic](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wired_case_acryic.jpg)|![Case- Top](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wired_switches.jpg)|![Case - Front](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wired_case_side.jpg)|![Case - Final](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wired_top.jpg)|
