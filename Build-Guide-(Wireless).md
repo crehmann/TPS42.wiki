@@ -1,8 +1,6 @@
-# Build Guide - Wireless
-
 The wireless build uses a Pro Micro-compatible Bluetooth board like the [nice!nano](https://nicekeyboards.com/nice-nano/) or [nRFMicro](https://github.com/joric/nrfmicro) and [ZMK](https://zmk.dev/) as firmware. Note: ZMK does not support the use of TrackPoint.
 
-## Bill Of Materials
+# Bill Of Materials
 
 | Part Name                | Amount | Notes / Link                                                 |
 | ------------------------ | ------ | ------------------------------------------------------------ |
@@ -20,7 +18,7 @@ The wireless build uses a Pro Micro-compatible Bluetooth board like the [nice!na
 | M2 Inserts               | 2      |                                                              |
 | M2 Screws                | 10     | For the M2 spacers, length around 4mm                        |
 
-### LCD Display Shield BOM
+## LCD Display Shield BOM
 
 | Part Name           | Amount | Notes / Link                                                 |
 | ------------------- | ------ | ------------------------------------------------------------ |
@@ -34,7 +32,7 @@ The wireless build uses a Pro Micro-compatible Bluetooth board like the [nice!na
 
 
 
-## Instructions
+# Instructions
 
 1. Solder the diodes to the bottom of the PCB
 4. Solder the hot swap sockets to the PCB
@@ -51,7 +49,7 @@ The wireless build uses a Pro Micro-compatible Bluetooth board like the [nice!na
 
 **Note:** Check the pictures in the asset folder for some visual aid.
 
-## ZMK Config
+# ZMK Config
 
 You can find my ZMK configuration in the following repository: [buzzard-config/boards/arm/tps42 at main · crehmann/buzzard-config (github.com)](https://github.com/crehmann/buzzard-config/tree/main/boards/arm/tps42)
 
