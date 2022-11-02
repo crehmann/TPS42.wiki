@@ -50,3 +50,6 @@ The wired build makes use of an Pro Micro microcontroller board and the [QMK](ht
 |----|----|----|----|
 |![TrackPoint - Back](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/trackpoint_back.jpg)|![TrackPoint - Front](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/trackpoint_front.jpg)|![TrackPoint - Labret](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/trackpoint_labret.jpg)|![TrackPoint - Wiring](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/trackpoint_wiring.jpg)|
 |![Case - Acriylic](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wired_case_acryic.jpg)|![Case- Top](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wired_switches.jpg)|![Case - Front](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wired_case_side.jpg)|![Case - Final](https://raw.githubusercontent.com/crehmann/TPS42/main/Assets/wired_top.jpg)|
+
+# QMK Configuration
+I haven't created a pull request to add the configuration to the QMK repository yet. But you can find it here in my fork: https://github.com/crehmann/qmk_firmware/tree/keyboard/add_tps42/keyboards/tps42
