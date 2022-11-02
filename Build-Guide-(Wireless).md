@@ -24,10 +24,10 @@ The wireless build uses a Pro Micro-compatible Bluetooth board like the [nice!na
 | ------------------- | ------ | ------------------------------------------------------------ |
 | LCD Shield          | 2      | *Optional:* If you want to use a memory friendly sharp memory display, then you will need two LCD shields in addition to the main PCB. See the [release page](https://github.com/crehmann/TPS42/releases) for the latest Gerber files or use KiCad to generate them (I ordered them with a thickness of only **0.6mm** to keep a low profile) |
 | LCD Display         | 2      | LS011B7DH03                                                  |
-| 560/680pF Capacitor | 1      | SMD 0603 Footprint                                           |
-| 1uF Capacitor       | 2      | SMD 0603 Footprint                                           |
-| 10kΩ Resistor       | 1      | SMD 0603 Footprint                                           |
-| Ferrite Beads       | 2      | SMD 0805 Footprint                                           |
+| 560/680pF Capacitor | 1      | SMD 0603 Footprint  (C1)                                     |
+| 1uF Capacitor       | 2      | SMD 0603 Footprint  (C2, C3)                                 |
+| 10kΩ Resistor       | 1      | SMD 0603 Footprint  (R1)                                     |
+| Ferrite Beads       | 2      | SMD 0805 Footprint  (FB1, FB2)                               |
 | FFC & FPC Connector | 1      | Pitch 0.5mm, Positions: 10                                   |
 
 
