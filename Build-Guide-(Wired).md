@@ -33,6 +33,7 @@ The wired build makes use of an Pro Micro microcontroller board and the [QMK](ht
 3. If you are going to use an OLED display, you may want to solder also the resistors R1 and R2 to the bottom side of the PCB
 4. Solder the hot swap sockets to the PCB
 5. Prepare two Serial/OLED shields (one for each side). Solder the TRRS connector and bridge the jumpers of the corresponding side (left/right)
+**NOTE:** Before 2022-12-13, the wrong (older) gerbe-zip file was uploaded in the release section. This is now corrected. If you've used the older version, you have also to bridge the single right jumper at the bottom of the left half: https://imgur.com/a/9kLwgpa
 6. Solder the Serial/OLED shield from the **bottom** to the main PCB. Make sure it is as flush as possible
 7. Solder the Pro Micro (facing down) to the top of the PCB. Make sure to bridge the jumpers on the bottom side of the PCB
 8. Solder the optional OLED display
