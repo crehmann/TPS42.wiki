@@ -55,3 +55,5 @@ The wireless build uses a Pro Micro-compatible Bluetooth board like the [nice!na
 You can find my ZMK configuration in the following repository: [buzzard-config/boards/arm/tps42 at main · crehmann/buzzard-config (github.com)](https://github.com/crehmann/buzzard-config/tree/main/boards/arm/tps42)
 
 Note that I have used a nRFmicro
+
+Another configuration from hunterwei which is using a shield configuration: https://github.com/hunterwei/tps42-config
